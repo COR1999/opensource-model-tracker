@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T08:02:27.197Z",
+  "fetchedAt": "2026-12-02T08:02:27.153Z",
   "lastUpdated": "2026-11-27",
   "models": [
     {
@@ -156,8 +156,8 @@
         "instructionFollowing": 82.9,
         "math": 80.6
       },
-      "inputPrice": 2,
-      "outputPrice": 10,
+      "inputPrice": 4,
+      "outputPrice": 20,
       "evidenceStatus": "supported",
       "interval90": {
         "lower": 84.42,
@@ -436,8 +436,8 @@
         "instructionFollowing": 74.2,
         "math": 74.5
       },
-      "inputPrice": 2,
-      "outputPrice": 10,
+      "inputPrice": 4,
+      "outputPrice": 20,
       "evidenceStatus": "supported",
       "interval90": {
         "lower": 75,
@@ -724,7 +724,7 @@
         "upper": 78.87
       },
       "categoryRanks": {
-        "agentic": 20,
+        "agentic": 21,
         "coding": 15,
         "reasoning": 19,
         "multimodalGrounded": 18,
@@ -808,8 +808,8 @@
         "instructionFollowing": 67,
         "math": 71.8
       },
-      "inputPrice": 4,
-      "outputPrice": 20,
+      "inputPrice": 5,
+      "outputPrice": 30,
       "evidenceStatus": "supported",
       "interval90": {
         "lower": 69.22,
@@ -817,7 +817,7 @@
       },
       "categoryRanks": {
         "agentic": 17,
-        "coding": 20,
+        "coding": 21,
         "reasoning": 16,
         "multimodalGrounded": 16,
         "knowledge": 14,
@@ -862,8 +862,8 @@
         "upper": 75.88
       },
       "categoryRanks": {
-        "agentic": 22,
-        "coding": 22,
+        "agentic": 23,
+        "coding": 23,
         "reasoning": 20,
         "multimodalGrounded": 26,
         "knowledge": 23,
@@ -912,7 +912,7 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 26,
+        "agentic": 27,
         "coding": null,
         "reasoning": 17,
         "multimodalGrounded": 33,
@@ -958,7 +958,7 @@
         "upper": 74.08
       },
       "categoryRanks": {
-        "agentic": 24,
+        "agentic": 25,
         "coding": 18,
         "reasoning": 24,
         "multimodalGrounded": 20,
@@ -1005,7 +1005,7 @@
       },
       "categoryRanks": {
         "agentic": 19,
-        "coding": 23,
+        "coding": 24,
         "reasoning": 33,
         "multimodalGrounded": 17,
         "knowledge": 29,
@@ -1050,8 +1050,8 @@
         "upper": 74.63
       },
       "categoryRanks": {
-        "agentic": 21,
-        "coding": 21,
+        "agentic": 22,
+        "coding": 22,
         "reasoning": 27,
         "multimodalGrounded": 19,
         "knowledge": 26,
@@ -1096,8 +1096,8 @@
         "upper": 73.22
       },
       "categoryRanks": {
-        "agentic": 28,
-        "coding": 40,
+        "agentic": 29,
+        "coding": 41,
         "reasoning": 18,
         "multimodalGrounded": 23,
         "knowledge": 22,
@@ -1196,7 +1196,7 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 32,
+        "agentic": 33,
         "coding": null,
         "reasoning": 21,
         "multimodalGrounded": null,
@@ -1246,8 +1246,8 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 29,
-        "coding": 24,
+        "agentic": 30,
+        "coding": 25,
         "reasoning": 28,
         "multimodalGrounded": 29,
         "knowledge": 33,
@@ -1292,8 +1292,8 @@
         "upper": 71.96
       },
       "categoryRanks": {
-        "agentic": 31,
-        "coding": 35,
+        "agentic": 32,
+        "coding": 36,
         "reasoning": 23,
         "multimodalGrounded": 24,
         "knowledge": 16,
@@ -1342,7 +1342,7 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 41,
+        "agentic": 42,
         "coding": 16,
         "reasoning": 41,
         "multimodalGrounded": 38,
@@ -1388,8 +1388,8 @@
         "upper": 70.54
       },
       "categoryRanks": {
-        "agentic": 43,
-        "coding": 37,
+        "agentic": 44,
+        "coding": 38,
         "reasoning": 25,
         "multimodalGrounded": 27,
         "knowledge": 20,
@@ -1438,8 +1438,8 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 23,
-        "coding": 34,
+        "agentic": 24,
+        "coding": 35,
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 24,
@@ -1484,8 +1484,8 @@
         "upper": 70.58
       },
       "categoryRanks": {
-        "agentic": 38,
-        "coding": 26,
+        "agentic": 39,
+        "coding": 27,
         "reasoning": 26,
         "multimodalGrounded": 48,
         "knowledge": 42,
@@ -1530,8 +1530,8 @@
         "upper": 70.08
       },
       "categoryRanks": {
-        "agentic": 36,
-        "coding": 27,
+        "agentic": 37,
+        "coding": 28,
         "reasoning": 35,
         "multimodalGrounded": 25,
         "knowledge": 37,
@@ -1580,8 +1580,8 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 33,
-        "coding": 25,
+        "agentic": 34,
+        "coding": 26,
         "reasoning": 31,
         "multimodalGrounded": 28,
         "knowledge": 38,
@@ -1626,8 +1626,8 @@
         "upper": 69.75
       },
       "categoryRanks": {
-        "agentic": 37,
-        "coding": 36,
+        "agentic": 38,
+        "coding": 37,
         "reasoning": 40,
         "multimodalGrounded": 32,
         "knowledge": 27,
@@ -1672,8 +1672,8 @@
         "upper": 69.45
       },
       "categoryRanks": {
-        "agentic": 39,
-        "coding": 30,
+        "agentic": 40,
+        "coding": 31,
         "reasoning": 34,
         "multimodalGrounded": 31,
         "knowledge": 41,
@@ -1718,8 +1718,8 @@
         "upper": 69.13
       },
       "categoryRanks": {
-        "agentic": 34,
-        "coding": 31,
+        "agentic": 35,
+        "coding": 32,
         "reasoning": 36,
         "multimodalGrounded": 21,
         "knowledge": 36,
@@ -1764,8 +1764,8 @@
         "upper": 67.73
       },
       "categoryRanks": {
-        "agentic": 25,
-        "coding": 28,
+        "agentic": 26,
+        "coding": 29,
         "reasoning": 38,
         "multimodalGrounded": 39,
         "knowledge": 82,
@@ -1810,8 +1810,8 @@
         "upper": 67.47
       },
       "categoryRanks": {
-        "agentic": 30,
-        "coding": 43,
+        "agentic": 31,
+        "coding": 44,
         "reasoning": 45,
         "multimodalGrounded": 47,
         "knowledge": 43,
@@ -1906,8 +1906,8 @@
         "upper": 67.23
       },
       "categoryRanks": {
-        "agentic": 49,
-        "coding": 38,
+        "agentic": 50,
+        "coding": 39,
         "reasoning": 43,
         "multimodalGrounded": 58,
         "knowledge": 48,
@@ -1956,8 +1956,8 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 40,
-        "coding": 32,
+        "agentic": 41,
+        "coding": 33,
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 45,
@@ -2002,8 +2002,8 @@
         "upper": 67.18
       },
       "categoryRanks": {
-        "agentic": 46,
-        "coding": 51,
+        "agentic": 47,
+        "coding": 52,
         "reasoning": 29,
         "multimodalGrounded": 52,
         "knowledge": 47,
@@ -2052,8 +2052,8 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 27,
-        "coding": 33,
+        "agentic": 28,
+        "coding": 34,
         "reasoning": 61,
         "multimodalGrounded": 40,
         "knowledge": null,
@@ -2102,8 +2102,8 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 45,
-        "coding": 41,
+        "agentic": 46,
+        "coding": 42,
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": null,
@@ -2152,8 +2152,8 @@
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 47,
-        "coding": 29,
+        "agentic": 48,
+        "coding": 30,
         "reasoning": 50,
         "multimodalGrounded": 46,
         "knowledge": 53,
@@ -2198,8 +2198,8 @@
         "upper": 66.07
       },
       "categoryRanks": {
-        "agentic": 55,
-        "coding": 55,
+        "agentic": 56,
+        "coding": 56,
         "reasoning": 30,
         "multimodalGrounded": 51,
         "knowledge": 46,
@@ -2244,8 +2244,8 @@
         "upper": 65.67
       },
       "categoryRanks": {
-        "agentic": 50,
-        "coding": 61,
+        "agentic": 51,
+        "coding": 62,
         "reasoning": 44,
         "multimodalGrounded": 35,
         "knowledge": 28,
@@ -2290,8 +2290,8 @@
         "upper": 65.39
       },
       "categoryRanks": {
-        "agentic": 42,
-        "coding": 46,
+        "agentic": 43,
+        "coding": 47,
         "reasoning": 55,
         "multimodalGrounded": 36,
         "knowledge": 35,
@@ -2336,8 +2336,8 @@
         "upper": 65.26
       },
       "categoryRanks": {
-        "agentic": 51,
-        "coding": 44,
+        "agentic": 52,
+        "coding": 45,
         "reasoning": 39,
         "multimodalGrounded": 49,
         "knowledge": 66,
