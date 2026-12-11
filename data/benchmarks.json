@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-10T08:02:26.932Z",
-  "lastUpdated": "2026-12-09",
+  "fetchedAt": "2026-12-11T08:02:26.864Z",
+  "lastUpdated": "2026-12-11",
   "models": [
     {
       "rank": 1,
@@ -244,7 +244,7 @@
         "reasoning": 87.6,
         "multimodalGrounded": 79.5,
         "knowledge": 80.1,
-        "multilingual": 74.3,
+        "multilingual": 74.4,
         "instructionFollowing": 78.8,
         "math": 79.7
       },
@@ -290,7 +290,7 @@
         "reasoning": 80.6,
         "multimodalGrounded": 80.4,
         "knowledge": 71.7,
-        "multilingual": 74.2,
+        "multilingual": 74.8,
         "instructionFollowing": 76,
         "math": 77.3
       },
@@ -353,7 +353,7 @@
         "reasoning": 7,
         "multimodalGrounded": 8,
         "knowledge": 7,
-        "multilingual": 5,
+        "multilingual": 6,
         "instructionFollowing": 9,
         "math": 7
       },
@@ -520,7 +520,7 @@
         "reasoning": 74.9,
         "multimodalGrounded": 75.9,
         "knowledge": 77.3,
-        "multilingual": 69.1,
+        "multilingual": 69.8,
         "instructionFollowing": 73.3,
         "math": 75.2
       },
@@ -566,7 +566,7 @@
         "reasoning": 75,
         "multimodalGrounded": 72.5,
         "knowledge": 63,
-        "multilingual": 69.4,
+        "multilingual": 69.9,
         "instructionFollowing": 69.7,
         "math": 74.2
       },
@@ -583,7 +583,7 @@
         "reasoning": 12,
         "multimodalGrounded": 14,
         "knowledge": 34,
-        "multilingual": 6,
+        "multilingual": 5,
         "instructionFollowing": 15,
         "math": 13
       },
@@ -662,7 +662,7 @@
         "reasoning": 74.6,
         "multimodalGrounded": 71,
         "knowledge": 70.5,
-        "multilingual": 68.8,
+        "multilingual": 69.6,
         "instructionFollowing": 72.4,
         "math": 72
       },
@@ -754,7 +754,7 @@
         "reasoning": 73.3,
         "multimodalGrounded": 72.6,
         "knowledge": 72.2,
-        "multilingual": 68.4,
+        "multilingual": 68.5,
         "instructionFollowing": 68.3,
         "math": 73.3
       },
@@ -800,7 +800,7 @@
         "reasoning": 73,
         "multimodalGrounded": 71.1,
         "knowledge": 72,
-        "multilingual": 68.1,
+        "multilingual": 68.2,
         "instructionFollowing": 67.2,
         "math": 71.9
       },
@@ -1326,7 +1326,7 @@
         "reasoning": 65.9,
         "multimodalGrounded": 67.7,
         "knowledge": 63.2,
-        "multilingual": 62.3,
+        "multilingual": 62.8,
         "instructionFollowing": null,
         "math": null
       },
@@ -1393,7 +1393,7 @@
         "reasoning": 23,
         "multimodalGrounded": 25,
         "knowledge": 16,
-        "multilingual": 12,
+        "multilingual": 13,
         "instructionFollowing": 22,
         "math": 26
       },
@@ -1518,7 +1518,7 @@
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 66.7,
-        "multilingual": 66.1,
+        "multilingual": 66.5,
         "instructionFollowing": null,
         "math": null
       },
@@ -1539,7 +1539,7 @@
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 24,
-        "multilingual": 13,
+        "multilingual": 12,
         "instructionFollowing": null,
         "math": null
       },
@@ -1614,7 +1614,7 @@
         "reasoning": 66.2,
         "multimodalGrounded": 60.5,
         "knowledge": 60.3,
-        "multilingual": 64.2,
+        "multilingual": 64.6,
         "instructionFollowing": 63.9,
         "math": 65.2
       },
@@ -1660,7 +1660,7 @@
         "reasoning": 66.4,
         "multimodalGrounded": 65.7,
         "knowledge": 63.5,
-        "multilingual": 60.9,
+        "multilingual": 61.5,
         "instructionFollowing": 63.9,
         "math": 65.1
       },
@@ -1681,7 +1681,7 @@
         "reasoning": 32,
         "multimodalGrounded": 28,
         "knowledge": 38,
-        "multilingual": 18,
+        "multilingual": 17,
         "instructionFollowing": 29,
         "math": 24
       },
@@ -1948,7 +1948,7 @@
         "reasoning": 62.6,
         "multimodalGrounded": 64.2,
         "knowledge": 50.2,
-        "multilingual": 55.9,
+        "multilingual": 56,
         "instructionFollowing": 58.1,
         "math": 62
       },
@@ -1965,7 +1965,7 @@
         "reasoning": 39,
         "multimodalGrounded": 40,
         "knowledge": 82,
-        "multilingual": 35,
+        "multilingual": 34,
         "instructionFollowing": 38,
         "math": 31
       },
@@ -2132,7 +2132,7 @@
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 59.9,
-        "multilingual": 59.2,
+        "multilingual": 59.7,
         "instructionFollowing": null,
         "math": null
       },
@@ -2153,7 +2153,7 @@
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 45,
-        "multilingual": 23,
+        "multilingual": 22,
         "instructionFollowing": null,
         "math": null
       },
