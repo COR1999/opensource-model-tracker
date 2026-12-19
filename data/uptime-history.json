@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:02:26.908Z",
+  "updatedAt": "2026-12-19T08:02:26.864Z",
   "days": {
     "nvidia/nemotron-3-ultra-550b-a55b": [
       {
@@ -36,6 +36,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 992
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 844
       }
     ],
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free": [
@@ -73,6 +78,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 522
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 851
       }
     ],
     "openrouter/google/gemma-4-26b-a4b-it:free": [
@@ -110,6 +120,11 @@
         "timestamp": 1797580946908,
         "status": "rate-limited",
         "responseTimeMs": 79
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "rate-limited",
+        "responseTimeMs": 132
       }
     ],
     "nvidia/nemotron-3.5-lightning-30b-a3b": [
@@ -147,6 +162,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 174
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 238
       }
     ],
     "openrouter/nvidia/nemotron-3.5-lightning:free": [
@@ -184,6 +204,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 222
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 299
       }
     ],
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": [
@@ -221,6 +246,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 1986
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 400
       }
     ],
     "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
@@ -258,6 +288,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 1996
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 415
       }
     ],
     "bigcode/starcoder2-15b": [
@@ -270,6 +305,11 @@
         "timestamp": 1797321747024,
         "status": "removed",
         "responseTimeMs": 39
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "removed",
+        "responseTimeMs": 40
       }
     ],
     "poolside/laguna-xs-2.1": [
@@ -307,6 +347,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 133
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 150
       }
     ],
     "openrouter/nvidia/nemotron-3.5-super-vl:free": [
@@ -344,6 +389,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 467
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 396
       }
     ],
     "nvidia/nemotron-3.5-super-vl-120b-a12b": [
@@ -381,6 +431,11 @@
         "timestamp": 1797580946908,
         "status": "working",
         "responseTimeMs": 320
+      },
+      {
+        "timestamp": 1797667346864,
+        "status": "working",
+        "responseTimeMs": 358
       }
     ]
   }
