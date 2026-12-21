@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-20T08:02:26.926Z",
-  "lastUpdated": "2026-12-19",
+  "fetchedAt": "2026-12-21T08:02:26.848Z",
+  "lastUpdated": "2026-12-20",
   "models": [
     {
       "rank": 1,
       "model": "GPT-6.3 Astra",
       "creator": "OpenAI",
       "sourceType": "Proprietary",
-      "overallScore": 95.1,
+      "overallScore": 95.2,
       "categoryScores": {
         "agentic": 95,
-        "coding": 96.1,
-        "reasoning": 94.7,
+        "coding": 96.3,
+        "reasoning": 94.8,
         "multimodalGrounded": 91.6,
-        "knowledge": 87.9,
+        "knowledge": 88.1,
         "multilingual": null,
-        "instructionFollowing": 89.4,
-        "math": 89.5
+        "instructionFollowing": 89.6,
+        "math": 89.7
       },
       "inputPrice": 8,
       "outputPrice": 40,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 90.38,
-        "upper": 99.86
+        "lower": 90.5,
+        "upper": 99.96
       },
       "categoryRanks": {
         "agentic": 1,
@@ -56,11 +56,11 @@
       "overallScore": 93.2,
       "categoryScores": {
         "agentic": 92.8,
-        "coding": 92.4,
+        "coding": 92.2,
         "reasoning": 93.7,
         "multimodalGrounded": 87.4,
         "knowledge": 92.1,
-        "multilingual": 87.8,
+        "multilingual": 87.7,
         "instructionFollowing": 87.6,
         "math": 87.2
       },
@@ -68,8 +68,8 @@
       "outputPrice": 40,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 88.37,
-        "upper": 98.09
+        "lower": 88.32,
+        "upper": 98.08
       },
       "categoryRanks": {
         "agentic": 3,
@@ -78,7 +78,7 @@
         "multimodalGrounded": 3,
         "knowledge": 1,
         "multilingual": 1,
-        "instructionFollowing": 1,
+        "instructionFollowing": 2,
         "math": 2
       },
       "categoryEvidence": {
@@ -99,23 +99,23 @@
       "model": "Gemini 4 Neon",
       "creator": "Google",
       "sourceType": "Proprietary",
-      "overallScore": 92.5,
+      "overallScore": 92.7,
       "categoryScores": {
-        "agentic": 92.3,
-        "coding": 92.4,
-        "reasoning": 93.8,
-        "multimodalGrounded": 82.6,
-        "knowledge": 88.5,
+        "agentic": 92.4,
+        "coding": 92.7,
+        "reasoning": 93.9,
+        "multimodalGrounded": 82.7,
+        "knowledge": 88.6,
         "multilingual": null,
-        "instructionFollowing": 87.5,
-        "math": 84.9
+        "instructionFollowing": 87.7,
+        "math": 85.1
       },
       "inputPrice": 3,
       "outputPrice": 15,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 88.27,
-        "upper": 96.77
+        "lower": 88.4,
+        "upper": 96.92
       },
       "categoryRanks": {
         "agentic": 4,
@@ -124,7 +124,7 @@
         "multimodalGrounded": 6,
         "knowledge": 2,
         "multilingual": null,
-        "instructionFollowing": 2,
+        "instructionFollowing": 1,
         "math": 3
       },
       "categoryEvidence": {
@@ -145,23 +145,23 @@
       "model": "GPT-6.2 Astra",
       "creator": "OpenAI",
       "sourceType": "Proprietary",
-      "overallScore": 91.4,
+      "overallScore": 91.2,
       "categoryScores": {
         "agentic": 93,
-        "coding": 90.3,
+        "coding": 89.2,
         "reasoning": 92.6,
         "multimodalGrounded": 91.1,
         "knowledge": 85.5,
         "multilingual": null,
-        "instructionFollowing": 83,
-        "math": 83.2
+        "instructionFollowing": 82.7,
+        "math": 83
       },
       "inputPrice": 8,
       "outputPrice": 40,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 87.16,
-        "upper": 95.68
+        "lower": 86.89,
+        "upper": 95.49
       },
       "categoryRanks": {
         "agentic": 2,
@@ -191,29 +191,29 @@
       "model": "Gemini 4 Carbon",
       "creator": "Google",
       "sourceType": "Proprietary",
-      "overallScore": 88.6,
+      "overallScore": 88.9,
       "categoryScores": {
-        "agentic": 88.7,
-        "coding": 91.8,
-        "reasoning": 88.9,
-        "multimodalGrounded": 86.2,
-        "knowledge": 83.6,
+        "agentic": 88.8,
+        "coding": 92.2,
+        "reasoning": 89.1,
+        "multimodalGrounded": 86.3,
+        "knowledge": 83.7,
         "multilingual": null,
-        "instructionFollowing": 82.9,
-        "math": 80.6
+        "instructionFollowing": 83.2,
+        "math": 80.8
       },
       "inputPrice": 4,
       "outputPrice": 20,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 84.43,
-        "upper": 92.75
+        "lower": 84.7,
+        "upper": 93.06
       },
       "categoryRanks": {
         "agentic": 5,
         "coding": 4,
         "reasoning": 5,
-        "multimodalGrounded": 5,
+        "multimodalGrounded": 4,
         "knowledge": 5,
         "multilingual": null,
         "instructionFollowing": 4,
@@ -237,29 +237,29 @@
       "model": "GPT-6.2 Sol",
       "creator": "OpenAI",
       "sourceType": "Proprietary",
-      "overallScore": 85.5,
+      "overallScore": 85.4,
       "categoryScores": {
-        "agentic": 87,
-        "coding": 82.5,
+        "agentic": 87.1,
+        "coding": 81.9,
         "reasoning": 88.9,
         "multimodalGrounded": 86.3,
-        "knowledge": 83,
+        "knowledge": 83.1,
         "multilingual": null,
-        "instructionFollowing": 76.7,
-        "math": 79.5
+        "instructionFollowing": 76.6,
+        "math": 79.4
       },
       "inputPrice": 2,
       "outputPrice": 10,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 81.17,
-        "upper": 89.91
+        "lower": 81.01,
+        "upper": 89.79
       },
       "categoryRanks": {
         "agentic": 6,
         "coding": 10,
         "reasoning": 6,
-        "multimodalGrounded": 4,
+        "multimodalGrounded": 5,
         "knowledge": 6,
         "multilingual": null,
         "instructionFollowing": 8,
@@ -285,8 +285,8 @@
       "sourceType": "Proprietary",
       "overallScore": 83.7,
       "categoryScores": {
-        "agentic": 86.8,
-        "coding": 82.5,
+        "agentic": 86.9,
+        "coding": 82.4,
         "reasoning": 87.7,
         "multimodalGrounded": 80.2,
         "knowledge": 80.2,
@@ -298,8 +298,8 @@
       "outputPrice": 50,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 79.59,
-        "upper": 87.83
+        "lower": 79.58,
+        "upper": 87.84
       },
       "categoryRanks": {
         "agentic": 8,
@@ -329,23 +329,23 @@
       "model": "Claude Opus 5.5",
       "creator": "Anthropic",
       "sourceType": "Proprietary",
-      "overallScore": 82.4,
+      "overallScore": 82.5,
       "categoryScores": {
-        "agentic": 87,
-        "coding": 87.6,
+        "agentic": 87.1,
+        "coding": 87.7,
         "reasoning": 80.7,
         "multimodalGrounded": 80.7,
-        "knowledge": 71.7,
+        "knowledge": 71.8,
         "multilingual": 74.7,
-        "instructionFollowing": 76,
+        "instructionFollowing": 76.1,
         "math": 77.4
       },
       "inputPrice": 4,
       "outputPrice": 20,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 78.4,
-        "upper": 86.44
+        "lower": 78.46,
+        "upper": 86.54
       },
       "categoryRanks": {
         "agentic": 7,
@@ -372,67 +372,17 @@
     },
     {
       "rank": 9,
-      "model": "Gemini Helium",
-      "creator": "Google",
-      "sourceType": "Proprietary",
-      "overallScore": 81.8,
-      "categoryScores": {
-        "agentic": 86.5,
-        "coding": 81.7,
-        "reasoning": null,
-        "multimodalGrounded": 80.3,
-        "knowledge": 80.7,
-        "multilingual": null,
-        "instructionFollowing": null,
-        "math": null
-      },
-      "inputPrice": 1.5,
-      "outputPrice": 7.5,
-      "evidenceStatus": "supported",
-      "interval90": {
-        "lower": 73.77,
-        "upper": 89.85,
-        "scope": "posterior-calibrated-90-estimated",
-        "validatedFutureTruth": false,
-        "coverageValidated": false,
-        "simultaneousRosterCoverageValidated": false
-      },
-      "categoryRanks": {
-        "agentic": 9,
-        "coding": 11,
-        "reasoning": null,
-        "multimodalGrounded": 9,
-        "knowledge": 7,
-        "multilingual": null,
-        "instructionFollowing": null,
-        "math": null
-      },
-      "categoryEvidence": {
-        "agentic": "supported",
-        "coding": "supported",
-        "reasoning": null,
-        "multimodalGrounded": "estimated",
-        "knowledge": "supported",
-        "multilingual": null,
-        "instructionFollowing": null,
-        "math": null
-      },
-      "methodologyVersion": "bench-align-v6.0-2026-11-19",
-      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
-    },
-    {
-      "rank": 10,
       "model": "GPT-6.1 Sol",
       "creator": "OpenAI",
       "sourceType": "Proprietary",
       "overallScore": 81.1,
       "categoryScores": {
-        "agentic": 83.9,
-        "coding": 80.9,
+        "agentic": 84,
+        "coding": 80.8,
         "reasoning": 82.7,
         "multimodalGrounded": 77.2,
         "knowledge": 78.8,
-        "multilingual": 71.8,
+        "multilingual": 71.9,
         "instructionFollowing": 74.1,
         "math": 78.3
       },
@@ -440,12 +390,12 @@
       "outputPrice": 10,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 77.03,
-        "upper": 85.21
+        "lower": 77.02,
+        "upper": 85.24
       },
       "categoryRanks": {
         "agentic": 10,
-        "coding": 14,
+        "coding": 13,
         "reasoning": 8,
         "multimodalGrounded": 10,
         "knowledge": 9,
@@ -467,33 +417,83 @@
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
     },
     {
+      "rank": 10,
+      "model": "Gemini Helium",
+      "creator": "Google",
+      "sourceType": "Proprietary",
+      "overallScore": 81.1,
+      "categoryScores": {
+        "agentic": 86.2,
+        "coding": 80.2,
+        "reasoning": null,
+        "multimodalGrounded": 80,
+        "knowledge": 80.5,
+        "multilingual": null,
+        "instructionFollowing": null,
+        "math": null
+      },
+      "inputPrice": 1.5,
+      "outputPrice": 7.5,
+      "evidenceStatus": "supported",
+      "interval90": {
+        "lower": 73.37,
+        "upper": 88.75,
+        "scope": "posterior-calibrated-90-estimated",
+        "validatedFutureTruth": false,
+        "coverageValidated": false,
+        "simultaneousRosterCoverageValidated": false
+      },
+      "categoryRanks": {
+        "agentic": 9,
+        "coding": 15,
+        "reasoning": null,
+        "multimodalGrounded": 9,
+        "knowledge": 7,
+        "multilingual": null,
+        "instructionFollowing": null,
+        "math": null
+      },
+      "categoryEvidence": {
+        "agentic": "supported",
+        "coding": "supported",
+        "reasoning": null,
+        "multimodalGrounded": "estimated",
+        "knowledge": "supported",
+        "multilingual": null,
+        "instructionFollowing": null,
+        "math": null
+      },
+      "methodologyVersion": "bench-align-v6.0-2026-11-19",
+      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
+    },
+    {
       "rank": 11,
       "model": "GPT-6.1 Terra",
       "creator": "OpenAI",
       "sourceType": "Proprietary",
       "overallScore": 80.8,
       "categoryScores": {
-        "agentic": 83.2,
+        "agentic": 83.3,
         "coding": 80.6,
         "reasoning": 80,
-        "multimodalGrounded": 73,
+        "multimodalGrounded": 73.1,
         "knowledge": 75.9,
         "multilingual": null,
-        "instructionFollowing": 73.3,
+        "instructionFollowing": 73.4,
         "math": 76.4
       },
       "inputPrice": 1,
       "outputPrice": 5,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 76.16,
-        "upper": 85.48
+        "lower": 76.15,
+        "upper": 85.51
       },
       "categoryRanks": {
         "agentic": 11,
-        "coding": 15,
+        "coding": 14,
         "reasoning": 10,
-        "multimodalGrounded": 14,
+        "multimodalGrounded": 13,
         "knowledge": 14,
         "multilingual": null,
         "instructionFollowing": 14,
@@ -520,7 +520,7 @@
       "overallScore": 79.7,
       "categoryScores": {
         "agentic": 83,
-        "coding": 81.6,
+        "coding": 81.7,
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 75,
@@ -532,8 +532,8 @@
       "outputPrice": null,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 70.13,
-        "upper": 89.27,
+        "lower": 70.14,
+        "upper": 89.3,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -541,7 +541,7 @@
       },
       "categoryRanks": {
         "agentic": 12,
-        "coding": 12,
+        "coding": 11,
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 15,
@@ -567,23 +567,23 @@
       "model": "Gemini 4 Argon",
       "creator": "Google",
       "sourceType": "Proprietary",
-      "overallScore": 79.4,
+      "overallScore": 79.2,
       "categoryScores": {
-        "agentic": 82,
-        "coding": 79.4,
+        "agentic": 82.1,
+        "coding": 79.3,
         "reasoning": 77.6,
         "multimodalGrounded": 73.4,
         "knowledge": 77.8,
         "multilingual": 72.6,
-        "instructionFollowing": 74.3,
-        "math": 74.6
+        "instructionFollowing": 74.2,
+        "math": 74.5
       },
       "inputPrice": 4,
       "outputPrice": 20,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 75.39,
-        "upper": 83.41
+        "lower": 75.22,
+        "upper": 83.28
       },
       "categoryRanks": {
         "agentic": 13,
@@ -613,29 +613,29 @@
       "model": "Gemini 4 Hydrogen",
       "creator": "Google",
       "sourceType": "Proprietary",
-      "overallScore": 79.1,
+      "overallScore": 78.9,
       "categoryScores": {
         "agentic": 81.8,
-        "coding": 77.9,
+        "coding": 76.6,
         "reasoning": 77.4,
-        "multimodalGrounded": 73,
+        "multimodalGrounded": 72.9,
         "knowledge": 77.6,
         "multilingual": null,
-        "instructionFollowing": 74.1,
+        "instructionFollowing": 73.9,
         "math": 74.3
       },
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 74.9,
-        "upper": 83.3
+        "lower": 74.73,
+        "upper": 83.17
       },
       "categoryRanks": {
         "agentic": 14,
-        "coding": 20,
+        "coding": 21,
         "reasoning": 12,
-        "multimodalGrounded": 13,
+        "multimodalGrounded": 14,
         "knowledge": 11,
         "multilingual": null,
         "instructionFollowing": 13,
@@ -661,9 +661,9 @@
       "sourceType": "Open Weight",
       "overallScore": 78.8,
       "categoryScores": {
-        "agentic": 76.3,
-        "coding": 85.9,
-        "reasoning": 74.5,
+        "agentic": 76.4,
+        "coding": 86,
+        "reasoning": 74.6,
         "multimodalGrounded": null,
         "knowledge": null,
         "multilingual": null,
@@ -674,15 +674,15 @@
       "outputPrice": 1.2,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 69.82,
-        "upper": 87.7,
+        "lower": 69.86,
+        "upper": 87.78,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
         "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 18,
+        "agentic": 17,
         "coding": 8,
         "reasoning": 20,
         "multimodalGrounded": null,
@@ -709,10 +709,10 @@
       "model": "Claude Fable 5.1",
       "creator": "Anthropic",
       "sourceType": "Proprietary",
-      "overallScore": 78.6,
+      "overallScore": 78.5,
       "categoryScores": {
-        "agentic": 80.4,
-        "coding": 81,
+        "agentic": 80.5,
+        "coding": 80.8,
         "reasoning": 74.9,
         "multimodalGrounded": 76,
         "knowledge": 77.3,
@@ -724,12 +724,12 @@
       "outputPrice": 50,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 74.5,
-        "upper": 82.62
+        "lower": 74.46,
+        "upper": 82.6
       },
       "categoryRanks": {
         "agentic": 16,
-        "coding": 13,
+        "coding": 12,
         "reasoning": 14,
         "multimodalGrounded": 11,
         "knowledge": 12,
@@ -755,10 +755,10 @@
       "model": "Claude Sonnet 5.5",
       "creator": "Anthropic",
       "sourceType": "Proprietary",
-      "overallScore": 77.4,
+      "overallScore": 77.5,
       "categoryScores": {
         "agentic": 81.4,
-        "coding": 86,
+        "coding": 86.1,
         "reasoning": 75,
         "multimodalGrounded": 72.4,
         "knowledge": 63.1,
@@ -770,8 +770,8 @@
       "outputPrice": 10,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 73.38,
-        "upper": 81.48
+        "lower": 73.4,
+        "upper": 81.54
       },
       "categoryRanks": {
         "agentic": 15,
@@ -803,28 +803,28 @@
       "sourceType": "Proprietary",
       "overallScore": 75,
       "categoryScores": {
-        "agentic": 76.2,
-        "coding": 76.4,
+        "agentic": 76.3,
+        "coding": 76.2,
         "reasoning": 74.7,
-        "multimodalGrounded": 70.8,
+        "multimodalGrounded": 70.9,
         "knowledge": 70.6,
         "multilingual": 69.5,
         "instructionFollowing": 72.5,
-        "math": 72.1
+        "math": 72
       },
       "inputPrice": 5,
       "outputPrice": 25,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 71.05,
-        "upper": 78.97
+        "lower": 70.99,
+        "upper": 78.95
       },
       "categoryRanks": {
         "agentic": 19,
         "coding": 22,
         "reasoning": 15,
         "multimodalGrounded": 18,
-        "knowledge": 20,
+        "knowledge": 21,
         "multilingual": 7,
         "instructionFollowing": 12,
         "math": 17
@@ -850,9 +850,9 @@
       "overallScore": 74.8,
       "categoryScores": {
         "agentic": 72.2,
-        "coding": 77.9,
+        "coding": 77.6,
         "reasoning": 70.9,
-        "multimodalGrounded": 69.7,
+        "multimodalGrounded": 69.8,
         "knowledge": 77.1,
         "multilingual": null,
         "instructionFollowing": 70.8,
@@ -862,12 +862,12 @@
       "outputPrice": 50,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 70.75,
-        "upper": 78.93
+        "lower": 70.67,
+        "upper": 78.87
       },
       "categoryRanks": {
         "agentic": 25,
-        "coding": 19,
+        "coding": 20,
         "reasoning": 21,
         "multimodalGrounded": 21,
         "knowledge": 13,
@@ -895,30 +895,30 @@
       "sourceType": "Proprietary",
       "overallScore": 73.8,
       "categoryScores": {
-        "agentic": 76.3,
-        "coding": 75.2,
+        "agentic": 76.4,
+        "coding": 74.9,
         "reasoning": 73.3,
-        "multimodalGrounded": 72.7,
+        "multimodalGrounded": 72.8,
         "knowledge": 72.3,
         "multilingual": 68.5,
-        "instructionFollowing": 68.4,
+        "instructionFollowing": 68.3,
         "math": 73.4
       },
       "inputPrice": 2,
       "outputPrice": 10,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 69.71,
-        "upper": 77.93
+        "lower": 69.64,
+        "upper": 77.9
       },
       "categoryRanks": {
-        "agentic": 17,
+        "agentic": 18,
         "coding": 23,
         "reasoning": 16,
         "multimodalGrounded": 15,
         "knowledge": 16,
         "multilingual": 9,
-        "instructionFollowing": 17,
+        "instructionFollowing": 18,
         "math": 15
       },
       "categoryEvidence": {
@@ -942,9 +942,9 @@
       "overallScore": 73.5,
       "categoryScores": {
         "agentic": 72.9,
-        "coding": 74.9,
+        "coding": 74.7,
         "reasoning": 73.1,
-        "multimodalGrounded": 71,
+        "multimodalGrounded": 70.9,
         "knowledge": 72.1,
         "multilingual": 68.2,
         "instructionFollowing": 67.2,
@@ -954,8 +954,8 @@
       "outputPrice": 30,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 69.52,
-        "upper": 77.52
+        "lower": 69.45,
+        "upper": 77.49
       },
       "categoryRanks": {
         "agentic": 21,
@@ -988,7 +988,7 @@
       "overallScore": 72.4,
       "categoryScores": {
         "agentic": 72.5,
-        "coding": 76.3,
+        "coding": 76.2,
         "reasoning": 68.6,
         "multimodalGrounded": null,
         "knowledge": null,
@@ -1000,8 +1000,8 @@
       "outputPrice": 2.7,
       "evidenceStatus": "estimated",
       "interval90": {
-        "lower": 61.26,
-        "upper": 83.62,
+        "lower": 61.23,
+        "upper": 83.61,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1037,10 +1037,10 @@
       "sourceType": "Proprietary",
       "overallScore": 71.4,
       "categoryScores": {
-        "agentic": 70.7,
+        "agentic": 70.6,
         "coding": 73.9,
         "reasoning": 70.3,
-        "multimodalGrounded": 65.6,
+        "multimodalGrounded": 65.5,
         "knowledge": 67.4,
         "multilingual": null,
         "instructionFollowing": 68.3,
@@ -1050,17 +1050,17 @@
       "outputPrice": 20,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 66.83,
-        "upper": 76.01
+        "lower": 66.8,
+        "upper": 76
       },
       "categoryRanks": {
         "agentic": 28,
         "coding": 28,
         "reasoning": 24,
-        "multimodalGrounded": 30,
+        "multimodalGrounded": 29,
         "knowledge": 25,
         "multilingual": null,
-        "instructionFollowing": 18,
+        "instructionFollowing": 17,
         "math": null
       },
       "categoryEvidence": {
@@ -1084,7 +1084,7 @@
       "overallScore": 71,
       "categoryScores": {
         "agentic": 75.8,
-        "coding": 72.9,
+        "coding": 72.8,
         "reasoning": 65.6,
         "multimodalGrounded": null,
         "knowledge": null,
@@ -1096,8 +1096,8 @@
       "outputPrice": 3.1,
       "evidenceStatus": "estimated",
       "interval90": {
-        "lower": 61.6,
-        "upper": 80.46,
+        "lower": 61.57,
+        "upper": 80.47,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1134,10 +1134,10 @@
       "overallScore": 70.7,
       "categoryScores": {
         "agentic": 68.6,
-        "coding": 78.7,
+        "coding": 78.6,
         "reasoning": 67.8,
-        "multimodalGrounded": 68.7,
-        "knowledge": 64.5,
+        "multimodalGrounded": 68.4,
+        "knowledge": 64.4,
         "multilingual": null,
         "instructionFollowing": 65.3,
         "math": 64.7
@@ -1146,8 +1146,8 @@
       "outputPrice": 1.2,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 66.63,
-        "upper": 74.75
+        "lower": 66.62,
+        "upper": 74.76
       },
       "categoryRanks": {
         "agentic": 30,
@@ -1182,7 +1182,7 @@
         "agentic": 72.3,
         "coding": 74.7,
         "reasoning": 64.3,
-        "multimodalGrounded": 72.4,
+        "multimodalGrounded": 72.3,
         "knowledge": 65.6,
         "multilingual": null,
         "instructionFollowing": 67.7,
@@ -1192,12 +1192,12 @@
       "outputPrice": 4.5,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 65.33,
-        "upper": 75.67
+        "lower": 65.31,
+        "upper": 75.69
       },
       "categoryRanks": {
         "agentic": 24,
-        "coding": 26,
+        "coding": 25,
         "reasoning": 34,
         "multimodalGrounded": 20,
         "knowledge": 31,
@@ -1238,8 +1238,8 @@
       "outputPrice": 3,
       "evidenceStatus": "estimated",
       "interval90": {
-        "lower": 60.78,
-        "upper": 79.94,
+        "lower": 60.76,
+        "upper": 79.96,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1270,52 +1270,6 @@
     },
     {
       "rank": 28,
-      "model": "Kimi K3.1 Pro",
-      "creator": "Moonshot AI",
-      "sourceType": "Open Weight",
-      "overallScore": 70.3,
-      "categoryScores": {
-        "agentic": 71.9,
-        "coding": 74.7,
-        "reasoning": 66.2,
-        "multimodalGrounded": 70.8,
-        "knowledge": 66.7,
-        "multilingual": null,
-        "instructionFollowing": 64.4,
-        "math": null
-      },
-      "inputPrice": 2,
-      "outputPrice": 10,
-      "evidenceStatus": "supported",
-      "interval90": {
-        "lower": 65.44,
-        "upper": 75.1
-      },
-      "categoryRanks": {
-        "agentic": 26,
-        "coding": 25,
-        "reasoning": 30,
-        "multimodalGrounded": 19,
-        "knowledge": 28,
-        "multilingual": null,
-        "instructionFollowing": 24,
-        "math": null
-      },
-      "categoryEvidence": {
-        "agentic": "supported",
-        "coding": "supported",
-        "reasoning": "supported",
-        "multimodalGrounded": "supported",
-        "knowledge": "estimated",
-        "multilingual": null,
-        "instructionFollowing": "supported",
-        "math": null
-      },
-      "methodologyVersion": "bench-align-v6.0-2026-11-19",
-      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
-    },
-    {
-      "rank": 29,
       "model": "GPT-5.5 Pro",
       "creator": "OpenAI",
       "sourceType": "Proprietary",
@@ -1323,7 +1277,7 @@
       "categoryScores": {
         "agentic": 68.3,
         "coding": null,
-        "reasoning": 75.1,
+        "reasoning": 75.2,
         "multimodalGrounded": 67.1,
         "knowledge": 68.7,
         "multilingual": null,
@@ -1335,7 +1289,7 @@
       "evidenceStatus": "supported",
       "interval90": {
         "lower": 60.39,
-        "upper": 80.13,
+        "upper": 80.15,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1365,6 +1319,52 @@
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
     },
     {
+      "rank": 29,
+      "model": "Kimi K3.1 Pro",
+      "creator": "Moonshot AI",
+      "sourceType": "Open Weight",
+      "overallScore": 70.3,
+      "categoryScores": {
+        "agentic": 72,
+        "coding": 74.7,
+        "reasoning": 66.2,
+        "multimodalGrounded": 70.8,
+        "knowledge": 66.7,
+        "multilingual": null,
+        "instructionFollowing": 64.4,
+        "math": null
+      },
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "evidenceStatus": "supported",
+      "interval90": {
+        "lower": 65.42,
+        "upper": 75.1
+      },
+      "categoryRanks": {
+        "agentic": 26,
+        "coding": 26,
+        "reasoning": 30,
+        "multimodalGrounded": 19,
+        "knowledge": 28,
+        "multilingual": null,
+        "instructionFollowing": 24,
+        "math": null
+      },
+      "categoryEvidence": {
+        "agentic": "supported",
+        "coding": "supported",
+        "reasoning": "supported",
+        "multimodalGrounded": "supported",
+        "knowledge": "estimated",
+        "multilingual": null,
+        "instructionFollowing": "supported",
+        "math": null
+      },
+      "methodologyVersion": "bench-align-v6.0-2026-11-19",
+      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
+    },
+    {
       "rank": 30,
       "model": "GPT-5.5",
       "creator": "OpenAI",
@@ -1372,24 +1372,24 @@
       "overallScore": 69.3,
       "categoryScores": {
         "agentic": 67.5,
-        "coding": 65.1,
+        "coding": 64.9,
         "reasoning": 72.8,
         "multimodalGrounded": 66.8,
         "knowledge": 68.5,
         "multilingual": null,
         "instructionFollowing": 65.9,
-        "math": 68.9
+        "math": 68.8
       },
       "inputPrice": 5,
       "outputPrice": 30,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 65.28,
-        "upper": 73.4
+        "lower": 65.21,
+        "upper": 73.37
       },
       "categoryRanks": {
         "agentic": 33,
-        "coding": 44,
+        "coding": 46,
         "reasoning": 19,
         "multimodalGrounded": 26,
         "knowledge": 24,
@@ -1417,10 +1417,10 @@
       "sourceType": "Pending",
       "overallScore": 68.4,
       "categoryScores": {
-        "agentic": 72.4,
+        "agentic": 72.5,
         "coding": null,
         "reasoning": 66.3,
-        "multimodalGrounded": 68.1,
+        "multimodalGrounded": 69,
         "knowledge": null,
         "multilingual": null,
         "instructionFollowing": 67.1,
@@ -1430,8 +1430,8 @@
       "outputPrice": 2.501,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 54.45,
-        "upper": 82.31,
+        "lower": 54.46,
+        "upper": 82.34,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1441,7 +1441,7 @@
         "agentic": 23,
         "coding": null,
         "reasoning": 35,
-        "multimodalGrounded": 23,
+        "multimodalGrounded": 25,
         "knowledge": null,
         "multilingual": null,
         "instructionFollowing": 23,
@@ -1451,7 +1451,7 @@
         "agentic": "supported",
         "coding": null,
         "reasoning": "estimated",
-        "multimodalGrounded": "supported",
+        "multimodalGrounded": "estimated",
         "knowledge": null,
         "multilingual": null,
         "instructionFollowing": "estimated",
@@ -1467,8 +1467,8 @@
       "sourceType": "Proprietary",
       "overallScore": 68.3,
       "categoryScores": {
-        "agentic": 70.9,
-        "coding": 68.7,
+        "agentic": 71,
+        "coding": 68.6,
         "reasoning": 64.1,
         "multimodalGrounded": 67.2,
         "knowledge": null,
@@ -1480,8 +1480,8 @@
       "outputPrice": 0.35,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 61.63,
-        "upper": 75.03,
+        "lower": 61.6,
+        "upper": 75.02,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1491,7 +1491,7 @@
         "agentic": 27,
         "coding": 41,
         "reasoning": 36,
-        "multimodalGrounded": 24,
+        "multimodalGrounded": 23,
         "knowledge": null,
         "multilingual": null,
         "instructionFollowing": null,
@@ -1519,7 +1519,7 @@
       "categoryScores": {
         "agentic": 68,
         "coding": null,
-        "reasoning": 72.8,
+        "reasoning": 72.9,
         "multimodalGrounded": null,
         "knowledge": 65.6,
         "multilingual": null,
@@ -1530,7 +1530,7 @@
       "outputPrice": 180,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 58.97,
+        "lower": 58.95,
         "upper": 77.65,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
@@ -1570,7 +1570,7 @@
         "agentic": 66.6,
         "coding": 71.5,
         "reasoning": 66,
-        "multimodalGrounded": 67.9,
+        "multimodalGrounded": 68.1,
         "knowledge": 63.3,
         "multilingual": 62.8,
         "instructionFollowing": null,
@@ -1580,8 +1580,8 @@
       "outputPrice": 0,
       "evidenceStatus": "estimated",
       "interval90": {
-        "lower": 61.49,
-        "upper": 74.67,
+        "lower": 61.52,
+        "upper": 74.68,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1591,7 +1591,7 @@
         "agentic": 37,
         "coding": 29,
         "reasoning": 31,
-        "multimodalGrounded": 28,
+        "multimodalGrounded": 27,
         "knowledge": 35,
         "multilingual": 15,
         "instructionFollowing": null,
@@ -1618,9 +1618,9 @@
       "overallScore": 67.8,
       "categoryScores": {
         "agentic": 65.8,
-        "coding": 65.2,
+        "coding": 65.1,
         "reasoning": 69.4,
-        "multimodalGrounded": 65.7,
+        "multimodalGrounded": 65.5,
         "knowledge": 71.6,
         "multilingual": 66.2,
         "instructionFollowing": 65.6,
@@ -1630,14 +1630,14 @@
       "outputPrice": 3.75,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 63.83,
-        "upper": 71.81
+        "lower": 63.81,
+        "upper": 71.83
       },
       "categoryRanks": {
         "agentic": 41,
         "coding": 43,
         "reasoning": 25,
-        "multimodalGrounded": 29,
+        "multimodalGrounded": 30,
         "knowledge": 19,
         "multilingual": 13,
         "instructionFollowing": 22,
@@ -1661,12 +1661,12 @@
       "model": "MiniMax M3.1 Flash",
       "creator": "MiniMax",
       "sourceType": "Open Weight",
-      "overallScore": 67.3,
+      "overallScore": 67.4,
       "categoryScores": {
         "agentic": 63.6,
-        "coding": 77.8,
+        "coding": 77.9,
         "reasoning": 61.6,
-        "multimodalGrounded": 62.4,
+        "multimodalGrounded": 62.3,
         "knowledge": 62.2,
         "multilingual": null,
         "instructionFollowing": null,
@@ -1676,8 +1676,8 @@
       "outputPrice": 0.6,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 58.5,
-        "upper": 76.14,
+        "lower": 58.54,
+        "upper": 76.18,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1685,7 +1685,7 @@
       },
       "categoryRanks": {
         "agentic": 49,
-        "coding": 21,
+        "coding": 19,
         "reasoning": 48,
         "multimodalGrounded": 48,
         "knowledge": 45,
@@ -1714,11 +1714,11 @@
       "overallScore": 66.6,
       "categoryScores": {
         "agentic": 69.9,
-        "coding": 66.2,
+        "coding": 66.1,
         "reasoning": null,
         "multimodalGrounded": null,
-        "knowledge": 66.8,
-        "multilingual": 66.5,
+        "knowledge": 66.7,
+        "multilingual": 66.4,
         "instructionFollowing": null,
         "math": null
       },
@@ -1726,8 +1726,8 @@
       "outputPrice": null,
       "evidenceStatus": "estimated",
       "interval90": {
-        "lower": 55.1,
-        "upper": 78.12,
+        "lower": 55.05,
+        "upper": 78.09,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1764,9 +1764,9 @@
       "overallScore": 66.6,
       "categoryScores": {
         "agentic": 63.4,
-        "coding": 65,
+        "coding": 64.9,
         "reasoning": 67.1,
-        "multimodalGrounded": 65.2,
+        "multimodalGrounded": 65.1,
         "knowledge": 69.7,
         "multilingual": 64.8,
         "instructionFollowing": 62.4,
@@ -1776,8 +1776,8 @@
       "outputPrice": 3.75,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 62.6,
-        "upper": 70.52
+        "lower": 62.59,
+        "upper": 70.53
       },
       "categoryRanks": {
         "agentic": 50,
@@ -1810,20 +1810,20 @@
       "overallScore": 66.5,
       "categoryScores": {
         "agentic": 66,
-        "coding": 70.2,
+        "coding": 70.1,
         "reasoning": 63.5,
-        "multimodalGrounded": 65.5,
+        "multimodalGrounded": 65.4,
         "knowledge": 62.4,
-        "multilingual": 62.3,
-        "instructionFollowing": 61.5,
+        "multilingual": 62.2,
+        "instructionFollowing": 61.4,
         "math": 65.7
       },
       "inputPrice": 2,
       "outputPrice": 12,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 62.34,
-        "upper": 70.66
+        "lower": 62.3,
+        "upper": 70.62
       },
       "categoryRanks": {
         "agentic": 40,
@@ -1853,10 +1853,10 @@
       "model": "Claude Opus 4.8",
       "creator": "Anthropic",
       "sourceType": "Proprietary",
-      "overallScore": 66.5,
+      "overallScore": 66.4,
       "categoryScores": {
-        "agentic": 65.6,
-        "coding": 69,
+        "agentic": 65.7,
+        "coding": 68.9,
         "reasoning": 66.3,
         "multimodalGrounded": 60.4,
         "knowledge": 60.3,
@@ -1868,8 +1868,8 @@
       "outputPrice": 25,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 62.45,
-        "upper": 70.45
+        "lower": 62.42,
+        "upper": 70.44
       },
       "categoryRanks": {
         "agentic": 43,
@@ -1902,7 +1902,7 @@
       "overallScore": 65.8,
       "categoryScores": {
         "agentic": 66.6,
-        "coding": 67.7,
+        "coding": 67.6,
         "reasoning": 62.8,
         "multimodalGrounded": 67.9,
         "knowledge": null,
@@ -1914,8 +1914,8 @@
       "outputPrice": 4.4,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 57.85,
-        "upper": 73.73,
+        "lower": 57.81,
+        "upper": 73.75,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -1925,7 +1925,7 @@
         "agentic": 36,
         "coding": 35,
         "reasoning": 42,
-        "multimodalGrounded": 27,
+        "multimodalGrounded": 28,
         "knowledge": null,
         "multilingual": null,
         "instructionFollowing": null,
@@ -1949,23 +1949,23 @@
       "model": "Qwen3.8 Max",
       "creator": "Alibaba",
       "sourceType": "Open Weight",
-      "overallScore": 65.4,
+      "overallScore": 65.3,
       "categoryScores": {
         "agentic": 64.8,
-        "coding": 67.4,
+        "coding": 67.3,
         "reasoning": 64.1,
         "multimodalGrounded": 65.2,
         "knowledge": 60.5,
         "multilingual": null,
-        "instructionFollowing": 60.9,
+        "instructionFollowing": 60.8,
         "math": 62.6
       },
       "inputPrice": null,
       "outputPrice": null,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 61.23,
-        "upper": 69.47
+        "lower": 61.2,
+        "upper": 69.46
       },
       "categoryRanks": {
         "agentic": 46,
@@ -1995,29 +1995,29 @@
       "model": "Grok 4.6",
       "creator": "xAI",
       "sourceType": "Proprietary",
-      "overallScore": 65.3,
+      "overallScore": 65.2,
       "categoryScores": {
         "agentic": 65.7,
-        "coding": 67.6,
+        "coding": 67.4,
         "reasoning": 62.9,
         "multimodalGrounded": 67.1,
         "knowledge": 62.9,
         "multilingual": null,
-        "instructionFollowing": 61.8,
-        "math": 62.6
+        "instructionFollowing": 61.7,
+        "math": 62.5
       },
       "inputPrice": 2,
       "outputPrice": 6,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 61.34,
-        "upper": 69.22
+        "lower": 61.27,
+        "upper": 69.19
       },
       "categoryRanks": {
         "agentic": 42,
         "coding": 36,
         "reasoning": 40,
-        "multimodalGrounded": 25,
+        "multimodalGrounded": 24,
         "knowledge": 38,
         "multilingual": null,
         "instructionFollowing": 30,
@@ -2044,7 +2044,7 @@
       "overallScore": 65.2,
       "categoryScores": {
         "agentic": 65.5,
-        "coding": 64.8,
+        "coding": 64.6,
         "reasoning": 61.8,
         "multimodalGrounded": 64.8,
         "knowledge": 66.5,
@@ -2056,8 +2056,8 @@
       "outputPrice": 15,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 60.89,
-        "upper": 69.51
+        "lower": 60.84,
+        "upper": 69.48
       },
       "categoryRanks": {
         "agentic": 44,
@@ -2090,20 +2090,20 @@
       "overallScore": 64.3,
       "categoryScores": {
         "agentic": 64.1,
-        "coding": 70.5,
+        "coding": 70.6,
         "reasoning": 64.3,
         "multimodalGrounded": 65.3,
         "knowledge": 60.2,
         "multilingual": 61.3,
         "instructionFollowing": 62.1,
-        "math": 63.4
+        "math": 63.5
       },
       "inputPrice": 0.3,
       "outputPrice": 1,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 57.44,
-        "upper": 71.18,
+        "lower": 57.46,
+        "upper": 71.22,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -2152,8 +2152,8 @@
       "outputPrice": 168,
       "evidenceStatus": "estimated",
       "interval90": {
-        "lower": 47.17,
-        "upper": 80.21,
+        "lower": 47.18,
+        "upper": 80.22,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -2187,12 +2187,12 @@
       "model": "GLM-5.3",
       "creator": "Z.AI",
       "sourceType": "Open Weight",
-      "overallScore": 63.5,
+      "overallScore": 63.4,
       "categoryScores": {
         "agentic": 66.3,
-        "coding": 63.1,
+        "coding": 62.9,
         "reasoning": 60.7,
-        "multimodalGrounded": 63.2,
+        "multimodalGrounded": 63.4,
         "knowledge": 60.3,
         "multilingual": null,
         "instructionFollowing": 60,
@@ -2202,12 +2202,12 @@
       "outputPrice": 0,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 59.46,
-        "upper": 67.5
+        "lower": 59.4,
+        "upper": 67.48
       },
       "categoryRanks": {
         "agentic": 38,
-        "coding": 50,
+        "coding": 49,
         "reasoning": 52,
         "multimodalGrounded": 52,
         "knowledge": 44,
@@ -2236,9 +2236,9 @@
       "overallScore": 63.3,
       "categoryScores": {
         "agentic": 68.4,
-        "coding": 66.9,
+        "coding": 66.7,
         "reasoning": 62.6,
-        "multimodalGrounded": 64.9,
+        "multimodalGrounded": 64.8,
         "knowledge": 50.3,
         "multilingual": 56,
         "instructionFollowing": 58.1,
@@ -2248,12 +2248,12 @@
       "outputPrice": 0.5,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 59.27,
-        "upper": 67.37
+        "lower": 59.2,
+        "upper": 67.34
       },
       "categoryRanks": {
         "agentic": 31,
-        "coding": 39,
+        "coding": 40,
         "reasoning": 43,
         "multimodalGrounded": 36,
         "knowledge": 84,
@@ -2282,24 +2282,24 @@
       "overallScore": 63.2,
       "categoryScores": {
         "agentic": 62.1,
-        "coding": 64.9,
+        "coding": 65.1,
         "reasoning": 61.1,
-        "multimodalGrounded": 56.8,
+        "multimodalGrounded": 56.4,
         "knowledge": 59.4,
         "multilingual": null,
         "instructionFollowing": 61.6,
-        "math": 61.2
+        "math": 61.3
       },
       "inputPrice": 5,
       "outputPrice": 25,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 59.08,
-        "upper": 67.22
+        "lower": 59.13,
+        "upper": 67.31
       },
       "categoryRanks": {
         "agentic": 55,
-        "coding": 46,
+        "coding": 44,
         "reasoning": 49,
         "multimodalGrounded": 62,
         "knowledge": 50,
@@ -2322,46 +2322,50 @@
     },
     {
       "rank": 50,
-      "model": "GPT-5.4",
-      "creator": "OpenAI",
-      "sourceType": "Proprietary",
+      "model": "Ornith-1.5-397B",
+      "creator": "Ornith AI",
+      "sourceType": "Open Weight",
       "overallScore": 63.1,
       "categoryScores": {
-        "agentic": 62.6,
-        "coding": 60.9,
-        "reasoning": 65.3,
-        "multimodalGrounded": 59.6,
-        "knowledge": 59.6,
-        "multilingual": null,
-        "instructionFollowing": 60.4,
-        "math": 63.2
+        "agentic": 63.8,
+        "coding": 66.9,
+        "reasoning": null,
+        "multimodalGrounded": null,
+        "knowledge": 59.9,
+        "multilingual": 59.7,
+        "instructionFollowing": null,
+        "math": null
       },
-      "inputPrice": 2.5,
-      "outputPrice": 15,
-      "evidenceStatus": "supported",
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "evidenceStatus": "estimated",
       "interval90": {
-        "lower": 58.92,
-        "upper": 67.32
+        "lower": 52.3,
+        "upper": 73.84,
+        "scope": "posterior-calibrated-90-estimated",
+        "validatedFutureTruth": false,
+        "coverageValidated": false,
+        "simultaneousRosterCoverageValidated": false
       },
       "categoryRanks": {
-        "agentic": 53,
-        "coding": 57,
-        "reasoning": 32,
-        "multimodalGrounded": 55,
-        "knowledge": 49,
-        "multilingual": null,
-        "instructionFollowing": 34,
-        "math": 30
+        "agentic": 48,
+        "coding": 38,
+        "reasoning": null,
+        "multimodalGrounded": null,
+        "knowledge": 47,
+        "multilingual": 22,
+        "instructionFollowing": null,
+        "math": null
       },
       "categoryEvidence": {
-        "agentic": "supported",
-        "coding": "supported",
-        "reasoning": "supported",
-        "multimodalGrounded": "supported",
-        "knowledge": "supported",
-        "multilingual": null,
-        "instructionFollowing": "supported",
-        "math": "supported"
+        "agentic": "estimated",
+        "coding": "estimated",
+        "reasoning": null,
+        "multimodalGrounded": null,
+        "knowledge": "estimated",
+        "multilingual": "estimated",
+        "instructionFollowing": null,
+        "math": null
       },
       "methodologyVersion": "bench-align-v6.0-2026-11-19",
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
