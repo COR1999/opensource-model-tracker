@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T08:02:26.848Z",
-  "lastUpdated": "2026-12-20",
+  "fetchedAt": "2026-12-22T08:02:26.868Z",
+  "lastUpdated": "2026-12-21",
   "models": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "outputPrice": 40,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 90.5,
-        "upper": 99.96
+        "lower": 90.49,
+        "upper": 99.95
       },
       "categoryRanks": {
         "agentic": 1,
@@ -68,8 +68,8 @@
       "outputPrice": 40,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 88.32,
-        "upper": 98.08
+        "lower": 88.33,
+        "upper": 98.09
       },
       "categoryRanks": {
         "agentic": 3,
@@ -104,7 +104,7 @@
         "agentic": 92.4,
         "coding": 92.7,
         "reasoning": 93.9,
-        "multimodalGrounded": 82.7,
+        "multimodalGrounded": 82.8,
         "knowledge": 88.6,
         "multilingual": null,
         "instructionFollowing": 87.7,
@@ -160,8 +160,8 @@
       "outputPrice": 40,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 86.89,
-        "upper": 95.49
+        "lower": 86.9,
+        "upper": 95.5
       },
       "categoryRanks": {
         "agentic": 2,
@@ -213,7 +213,7 @@
         "agentic": 5,
         "coding": 4,
         "reasoning": 5,
-        "multimodalGrounded": 4,
+        "multimodalGrounded": 5,
         "knowledge": 5,
         "multilingual": null,
         "instructionFollowing": 4,
@@ -241,9 +241,9 @@
       "categoryScores": {
         "agentic": 87.1,
         "coding": 81.9,
-        "reasoning": 88.9,
+        "reasoning": 88.8,
         "multimodalGrounded": 86.3,
-        "knowledge": 83.1,
+        "knowledge": 83,
         "multilingual": null,
         "instructionFollowing": 76.6,
         "math": 79.4
@@ -252,14 +252,14 @@
       "outputPrice": 10,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 81.01,
-        "upper": 89.79
+        "lower": 80.99,
+        "upper": 89.77
       },
       "categoryRanks": {
         "agentic": 6,
-        "coding": 10,
+        "coding": 11,
         "reasoning": 6,
-        "multimodalGrounded": 5,
+        "multimodalGrounded": 4,
         "knowledge": 6,
         "multilingual": null,
         "instructionFollowing": 8,
@@ -280,6 +280,56 @@
     },
     {
       "rank": 7,
+      "model": "Gemini Helium",
+      "creator": "Google",
+      "sourceType": "Proprietary",
+      "overallScore": 85,
+      "categoryScores": {
+        "agentic": 86.7,
+        "coding": 82.8,
+        "reasoning": 87.2,
+        "multimodalGrounded": 81.7,
+        "knowledge": 81.7,
+        "multilingual": null,
+        "instructionFollowing": null,
+        "math": null
+      },
+      "inputPrice": 1.5,
+      "outputPrice": 7.5,
+      "evidenceStatus": "supported",
+      "interval90": {
+        "lower": 78.85,
+        "upper": 91.19,
+        "scope": "posterior-calibrated-90-estimated",
+        "validatedFutureTruth": false,
+        "coverageValidated": false,
+        "simultaneousRosterCoverageValidated": false
+      },
+      "categoryRanks": {
+        "agentic": 9,
+        "coding": 9,
+        "reasoning": 8,
+        "multimodalGrounded": 9,
+        "knowledge": 7,
+        "multilingual": null,
+        "instructionFollowing": null,
+        "math": null
+      },
+      "categoryEvidence": {
+        "agentic": "supported",
+        "coding": "supported",
+        "reasoning": "estimated",
+        "multimodalGrounded": "estimated",
+        "knowledge": "supported",
+        "multilingual": null,
+        "instructionFollowing": null,
+        "math": null
+      },
+      "methodologyVersion": "bench-align-v6.0-2026-11-19",
+      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
+    },
+    {
+      "rank": 8,
       "model": "GPT-6 Astra",
       "creator": "OpenAI",
       "sourceType": "Proprietary",
@@ -288,7 +338,7 @@
         "agentic": 86.9,
         "coding": 82.4,
         "reasoning": 87.7,
-        "multimodalGrounded": 80.2,
+        "multimodalGrounded": 79.9,
         "knowledge": 80.2,
         "multilingual": 74.4,
         "instructionFollowing": 78.8,
@@ -303,7 +353,7 @@
       },
       "categoryRanks": {
         "agentic": 8,
-        "coding": 9,
+        "coding": 10,
         "reasoning": 7,
         "multimodalGrounded": 8,
         "knowledge": 8,
@@ -325,7 +375,7 @@
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
     },
     {
-      "rank": 8,
+      "rank": 9,
       "model": "Claude Opus 5.5",
       "creator": "Anthropic",
       "sourceType": "Proprietary",
@@ -334,7 +384,7 @@
         "agentic": 87.1,
         "coding": 87.7,
         "reasoning": 80.7,
-        "multimodalGrounded": 80.7,
+        "multimodalGrounded": 80.8,
         "knowledge": 71.8,
         "multilingual": 74.7,
         "instructionFollowing": 76.1,
@@ -350,7 +400,7 @@
       "categoryRanks": {
         "agentic": 7,
         "coding": 6,
-        "reasoning": 9,
+        "reasoning": 10,
         "multimodalGrounded": 7,
         "knowledge": 18,
         "multilingual": 2,
@@ -371,7 +421,7 @@
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
     },
     {
-      "rank": 9,
+      "rank": 10,
       "model": "GPT-6.1 Sol",
       "creator": "OpenAI",
       "sourceType": "Proprietary",
@@ -381,7 +431,7 @@
         "coding": 80.8,
         "reasoning": 82.7,
         "multimodalGrounded": 77.2,
-        "knowledge": 78.8,
+        "knowledge": 78.9,
         "multilingual": 71.9,
         "instructionFollowing": 74.1,
         "math": 78.3
@@ -395,8 +445,8 @@
       },
       "categoryRanks": {
         "agentic": 10,
-        "coding": 13,
-        "reasoning": 8,
+        "coding": 14,
+        "reasoning": 9,
         "multimodalGrounded": 10,
         "knowledge": 9,
         "multilingual": 5,
@@ -417,56 +467,6 @@
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
     },
     {
-      "rank": 10,
-      "model": "Gemini Helium",
-      "creator": "Google",
-      "sourceType": "Proprietary",
-      "overallScore": 81.1,
-      "categoryScores": {
-        "agentic": 86.2,
-        "coding": 80.2,
-        "reasoning": null,
-        "multimodalGrounded": 80,
-        "knowledge": 80.5,
-        "multilingual": null,
-        "instructionFollowing": null,
-        "math": null
-      },
-      "inputPrice": 1.5,
-      "outputPrice": 7.5,
-      "evidenceStatus": "supported",
-      "interval90": {
-        "lower": 73.37,
-        "upper": 88.75,
-        "scope": "posterior-calibrated-90-estimated",
-        "validatedFutureTruth": false,
-        "coverageValidated": false,
-        "simultaneousRosterCoverageValidated": false
-      },
-      "categoryRanks": {
-        "agentic": 9,
-        "coding": 15,
-        "reasoning": null,
-        "multimodalGrounded": 9,
-        "knowledge": 7,
-        "multilingual": null,
-        "instructionFollowing": null,
-        "math": null
-      },
-      "categoryEvidence": {
-        "agentic": "supported",
-        "coding": "supported",
-        "reasoning": null,
-        "multimodalGrounded": "estimated",
-        "knowledge": "supported",
-        "multilingual": null,
-        "instructionFollowing": null,
-        "math": null
-      },
-      "methodologyVersion": "bench-align-v6.0-2026-11-19",
-      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence."
-    },
-    {
       "rank": 11,
       "model": "GPT-6.1 Terra",
       "creator": "OpenAI",
@@ -476,7 +476,7 @@
         "agentic": 83.3,
         "coding": 80.6,
         "reasoning": 80,
-        "multimodalGrounded": 73.1,
+        "multimodalGrounded": 73.2,
         "knowledge": 75.9,
         "multilingual": null,
         "instructionFollowing": 73.4,
@@ -491,8 +491,8 @@
       },
       "categoryRanks": {
         "agentic": 11,
-        "coding": 14,
-        "reasoning": 10,
+        "coding": 15,
+        "reasoning": 11,
         "multimodalGrounded": 13,
         "knowledge": 14,
         "multilingual": null,
@@ -541,7 +541,7 @@
       },
       "categoryRanks": {
         "agentic": 12,
-        "coding": 11,
+        "coding": 12,
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 15,
@@ -572,7 +572,7 @@
         "agentic": 82.1,
         "coding": 79.3,
         "reasoning": 77.6,
-        "multimodalGrounded": 73.4,
+        "multimodalGrounded": 73.6,
         "knowledge": 77.8,
         "multilingual": 72.6,
         "instructionFollowing": 74.2,
@@ -588,7 +588,7 @@
       "categoryRanks": {
         "agentic": 13,
         "coding": 16,
-        "reasoning": 11,
+        "reasoning": 12,
         "multimodalGrounded": 12,
         "knowledge": 10,
         "multilingual": 4,
@@ -634,8 +634,8 @@
       "categoryRanks": {
         "agentic": 14,
         "coding": 21,
-        "reasoning": 12,
-        "multimodalGrounded": 14,
+        "reasoning": 13,
+        "multimodalGrounded": 15,
         "knowledge": 11,
         "multilingual": null,
         "instructionFollowing": 13,
@@ -684,7 +684,7 @@
       "categoryRanks": {
         "agentic": 17,
         "coding": 8,
-        "reasoning": 20,
+        "reasoning": 21,
         "multimodalGrounded": null,
         "knowledge": null,
         "multilingual": null,
@@ -713,8 +713,8 @@
       "categoryScores": {
         "agentic": 80.5,
         "coding": 80.8,
-        "reasoning": 74.9,
-        "multimodalGrounded": 76,
+        "reasoning": 75,
+        "multimodalGrounded": 76.1,
         "knowledge": 77.3,
         "multilingual": 69.7,
         "instructionFollowing": 73.3,
@@ -729,8 +729,8 @@
       },
       "categoryRanks": {
         "agentic": 16,
-        "coding": 12,
-        "reasoning": 14,
+        "coding": 13,
+        "reasoning": 15,
         "multimodalGrounded": 11,
         "knowledge": 12,
         "multilingual": 8,
@@ -760,7 +760,7 @@
         "agentic": 81.4,
         "coding": 86.1,
         "reasoning": 75,
-        "multimodalGrounded": 72.4,
+        "multimodalGrounded": 72.5,
         "knowledge": 63.1,
         "multilingual": 69.8,
         "instructionFollowing": 69.7,
@@ -776,7 +776,7 @@
       "categoryRanks": {
         "agentic": 15,
         "coding": 7,
-        "reasoning": 13,
+        "reasoning": 14,
         "multimodalGrounded": 16,
         "knowledge": 36,
         "multilingual": 6,
@@ -806,7 +806,7 @@
         "agentic": 76.3,
         "coding": 76.2,
         "reasoning": 74.7,
-        "multimodalGrounded": 70.9,
+        "multimodalGrounded": 70.7,
         "knowledge": 70.6,
         "multilingual": 69.5,
         "instructionFollowing": 72.5,
@@ -822,8 +822,8 @@
       "categoryRanks": {
         "agentic": 19,
         "coding": 22,
-        "reasoning": 15,
-        "multimodalGrounded": 18,
+        "reasoning": 16,
+        "multimodalGrounded": 19,
         "knowledge": 21,
         "multilingual": 7,
         "instructionFollowing": 12,
@@ -852,7 +852,7 @@
         "agentic": 72.2,
         "coding": 77.6,
         "reasoning": 70.9,
-        "multimodalGrounded": 69.8,
+        "multimodalGrounded": 69.9,
         "knowledge": 77.1,
         "multilingual": null,
         "instructionFollowing": 70.8,
@@ -868,7 +868,7 @@
       "categoryRanks": {
         "agentic": 25,
         "coding": 20,
-        "reasoning": 21,
+        "reasoning": 22,
         "multimodalGrounded": 21,
         "knowledge": 13,
         "multilingual": null,
@@ -898,7 +898,7 @@
         "agentic": 76.4,
         "coding": 74.9,
         "reasoning": 73.3,
-        "multimodalGrounded": 72.8,
+        "multimodalGrounded": 73,
         "knowledge": 72.3,
         "multilingual": 68.5,
         "instructionFollowing": 68.3,
@@ -914,8 +914,8 @@
       "categoryRanks": {
         "agentic": 18,
         "coding": 23,
-        "reasoning": 16,
-        "multimodalGrounded": 15,
+        "reasoning": 17,
+        "multimodalGrounded": 14,
         "knowledge": 16,
         "multilingual": 9,
         "instructionFollowing": 18,
@@ -944,7 +944,7 @@
         "agentic": 72.9,
         "coding": 74.7,
         "reasoning": 73.1,
-        "multimodalGrounded": 70.9,
+        "multimodalGrounded": 71.2,
         "knowledge": 72.1,
         "multilingual": 68.2,
         "instructionFollowing": 67.2,
@@ -960,7 +960,7 @@
       "categoryRanks": {
         "agentic": 21,
         "coding": 24,
-        "reasoning": 18,
+        "reasoning": 19,
         "multimodalGrounded": 17,
         "knowledge": 17,
         "multilingual": 10,
@@ -1010,7 +1010,7 @@
       "categoryRanks": {
         "agentic": 22,
         "coding": 27,
-        "reasoning": 28,
+        "reasoning": 29,
         "multimodalGrounded": null,
         "knowledge": null,
         "multilingual": null,
@@ -1050,14 +1050,14 @@
       "outputPrice": 20,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 66.8,
-        "upper": 76
+        "lower": 66.81,
+        "upper": 76.01
       },
       "categoryRanks": {
         "agentic": 28,
         "coding": 28,
-        "reasoning": 24,
-        "multimodalGrounded": 29,
+        "reasoning": 25,
+        "multimodalGrounded": 31,
         "knowledge": 25,
         "multilingual": null,
         "instructionFollowing": 17,
@@ -1106,7 +1106,7 @@
       "categoryRanks": {
         "agentic": 20,
         "coding": 30,
-        "reasoning": 38,
+        "reasoning": 39,
         "multimodalGrounded": null,
         "knowledge": null,
         "multilingual": null,
@@ -1136,7 +1136,7 @@
         "agentic": 68.6,
         "coding": 78.6,
         "reasoning": 67.8,
-        "multimodalGrounded": 68.4,
+        "multimodalGrounded": 68.7,
         "knowledge": 64.4,
         "multilingual": null,
         "instructionFollowing": 65.3,
@@ -1152,7 +1152,7 @@
       "categoryRanks": {
         "agentic": 30,
         "coding": 18,
-        "reasoning": 26,
+        "reasoning": 27,
         "multimodalGrounded": 22,
         "knowledge": 33,
         "multilingual": null,
@@ -1182,7 +1182,7 @@
         "agentic": 72.3,
         "coding": 74.7,
         "reasoning": 64.3,
-        "multimodalGrounded": 72.3,
+        "multimodalGrounded": 72.4,
         "knowledge": 65.6,
         "multilingual": null,
         "instructionFollowing": 67.7,
@@ -1198,7 +1198,7 @@
       "categoryRanks": {
         "agentic": 24,
         "coding": 25,
-        "reasoning": 34,
+        "reasoning": 35,
         "multimodalGrounded": 20,
         "knowledge": 31,
         "multilingual": null,
@@ -1278,7 +1278,7 @@
         "agentic": 68.3,
         "coding": null,
         "reasoning": 75.2,
-        "multimodalGrounded": 67.1,
+        "multimodalGrounded": 67.2,
         "knowledge": 68.7,
         "multilingual": null,
         "instructionFollowing": 66.1,
@@ -1298,7 +1298,7 @@
       "categoryRanks": {
         "agentic": 32,
         "coding": null,
-        "reasoning": 17,
+        "reasoning": 18,
         "multimodalGrounded": 35,
         "knowledge": 27,
         "multilingual": null,
@@ -1328,7 +1328,7 @@
         "agentic": 72,
         "coding": 74.7,
         "reasoning": 66.2,
-        "multimodalGrounded": 70.8,
+        "multimodalGrounded": 70.9,
         "knowledge": 66.7,
         "multilingual": null,
         "instructionFollowing": 64.4,
@@ -1344,8 +1344,8 @@
       "categoryRanks": {
         "agentic": 26,
         "coding": 26,
-        "reasoning": 30,
-        "multimodalGrounded": 19,
+        "reasoning": 31,
+        "multimodalGrounded": 18,
         "knowledge": 28,
         "multilingual": null,
         "instructionFollowing": 24,
@@ -1374,7 +1374,7 @@
         "agentic": 67.5,
         "coding": 64.9,
         "reasoning": 72.8,
-        "multimodalGrounded": 66.8,
+        "multimodalGrounded": 66.9,
         "knowledge": 68.5,
         "multilingual": null,
         "instructionFollowing": 65.9,
@@ -1390,7 +1390,7 @@
       "categoryRanks": {
         "agentic": 33,
         "coding": 46,
-        "reasoning": 19,
+        "reasoning": 20,
         "multimodalGrounded": 26,
         "knowledge": 24,
         "multilingual": null,
@@ -1417,7 +1417,7 @@
       "sourceType": "Pending",
       "overallScore": 68.4,
       "categoryScores": {
-        "agentic": 72.5,
+        "agentic": 72.4,
         "coding": null,
         "reasoning": 66.3,
         "multimodalGrounded": 69,
@@ -1440,7 +1440,7 @@
       "categoryRanks": {
         "agentic": 23,
         "coding": null,
-        "reasoning": 35,
+        "reasoning": 36,
         "multimodalGrounded": 25,
         "knowledge": null,
         "multilingual": null,
@@ -1490,7 +1490,7 @@
       "categoryRanks": {
         "agentic": 27,
         "coding": 41,
-        "reasoning": 36,
+        "reasoning": 37,
         "multimodalGrounded": 23,
         "knowledge": null,
         "multilingual": null,
@@ -1540,7 +1540,7 @@
       "categoryRanks": {
         "agentic": 39,
         "coding": null,
-        "reasoning": 22,
+        "reasoning": 23,
         "multimodalGrounded": null,
         "knowledge": 34,
         "multilingual": null,
@@ -1590,7 +1590,7 @@
       "categoryRanks": {
         "agentic": 37,
         "coding": 29,
-        "reasoning": 31,
+        "reasoning": 32,
         "multimodalGrounded": 27,
         "knowledge": 35,
         "multilingual": 15,
@@ -1636,7 +1636,7 @@
       "categoryRanks": {
         "agentic": 41,
         "coding": 43,
-        "reasoning": 25,
+        "reasoning": 26,
         "multimodalGrounded": 30,
         "knowledge": 19,
         "multilingual": 13,
@@ -1686,7 +1686,7 @@
       "categoryRanks": {
         "agentic": 49,
         "coding": 19,
-        "reasoning": 48,
+        "reasoning": 49,
         "multimodalGrounded": 48,
         "knowledge": 45,
         "multilingual": null,
@@ -1718,7 +1718,7 @@
         "reasoning": null,
         "multimodalGrounded": null,
         "knowledge": 66.7,
-        "multilingual": 66.4,
+        "multilingual": 66.5,
         "instructionFollowing": null,
         "math": null
       },
@@ -1766,7 +1766,7 @@
         "agentic": 63.4,
         "coding": 64.9,
         "reasoning": 67.1,
-        "multimodalGrounded": 65.1,
+        "multimodalGrounded": 65.3,
         "knowledge": 69.7,
         "multilingual": 64.8,
         "instructionFollowing": 62.4,
@@ -1782,8 +1782,8 @@
       "categoryRanks": {
         "agentic": 50,
         "coding": 45,
-        "reasoning": 27,
-        "multimodalGrounded": 34,
+        "reasoning": 28,
+        "multimodalGrounded": 33,
         "knowledge": 22,
         "multilingual": 14,
         "instructionFollowing": 29,
@@ -1812,7 +1812,7 @@
         "agentic": 66,
         "coding": 70.1,
         "reasoning": 63.5,
-        "multimodalGrounded": 65.4,
+        "multimodalGrounded": 65.8,
         "knowledge": 62.4,
         "multilingual": 62.2,
         "instructionFollowing": 61.4,
@@ -1822,14 +1822,14 @@
       "outputPrice": 12,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 62.3,
-        "upper": 70.62
+        "lower": 62.29,
+        "upper": 70.61
       },
       "categoryRanks": {
         "agentic": 40,
         "coding": 32,
-        "reasoning": 39,
-        "multimodalGrounded": 31,
+        "reasoning": 40,
+        "multimodalGrounded": 29,
         "knowledge": 39,
         "multilingual": 16,
         "instructionFollowing": 32,
@@ -1868,13 +1868,13 @@
       "outputPrice": 25,
       "evidenceStatus": "supported",
       "interval90": {
-        "lower": 62.42,
-        "upper": 70.44
+        "lower": 62.41,
+        "upper": 70.43
       },
       "categoryRanks": {
         "agentic": 43,
         "coding": 33,
-        "reasoning": 29,
+        "reasoning": 30,
         "multimodalGrounded": 53,
         "knowledge": 43,
         "multilingual": 11,
@@ -1904,7 +1904,7 @@
         "agentic": 66.6,
         "coding": 67.6,
         "reasoning": 62.8,
-        "multimodalGrounded": 67.9,
+        "multimodalGrounded": 68,
         "knowledge": null,
         "multilingual": null,
         "instructionFollowing": null,
@@ -1924,7 +1924,7 @@
       "categoryRanks": {
         "agentic": 36,
         "coding": 35,
-        "reasoning": 42,
+        "reasoning": 43,
         "multimodalGrounded": 28,
         "knowledge": null,
         "multilingual": null,
@@ -1954,7 +1954,7 @@
         "agentic": 64.8,
         "coding": 67.3,
         "reasoning": 64.1,
-        "multimodalGrounded": 65.2,
+        "multimodalGrounded": 65.3,
         "knowledge": 60.5,
         "multilingual": null,
         "instructionFollowing": 60.8,
@@ -1970,8 +1970,8 @@
       "categoryRanks": {
         "agentic": 46,
         "coding": 37,
-        "reasoning": 37,
-        "multimodalGrounded": 33,
+        "reasoning": 38,
+        "multimodalGrounded": 32,
         "knowledge": 42,
         "multilingual": null,
         "instructionFollowing": 33,
@@ -2016,7 +2016,7 @@
       "categoryRanks": {
         "agentic": 42,
         "coding": 36,
-        "reasoning": 40,
+        "reasoning": 41,
         "multimodalGrounded": 24,
         "knowledge": 38,
         "multilingual": null,
@@ -2046,7 +2046,7 @@
         "agentic": 65.5,
         "coding": 64.6,
         "reasoning": 61.8,
-        "multimodalGrounded": 64.8,
+        "multimodalGrounded": 64.9,
         "knowledge": 66.5,
         "multilingual": null,
         "instructionFollowing": 63.8,
@@ -2062,7 +2062,7 @@
       "categoryRanks": {
         "agentic": 44,
         "coding": 47,
-        "reasoning": 46,
+        "reasoning": 47,
         "multimodalGrounded": 37,
         "knowledge": 29,
         "multilingual": null,
@@ -2112,8 +2112,8 @@
       "categoryRanks": {
         "agentic": 47,
         "coding": 31,
-        "reasoning": 45,
-        "multimodalGrounded": 32,
+        "reasoning": 46,
+        "multimodalGrounded": 34,
         "knowledge": 46,
         "multilingual": 17,
         "instructionFollowing": 35,
@@ -2152,8 +2152,8 @@
       "outputPrice": 168,
       "evidenceStatus": "estimated",
       "interval90": {
-        "lower": 47.18,
-        "upper": 80.22,
+        "lower": 47.17,
+        "upper": 80.23,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -2162,7 +2162,7 @@
       "categoryRanks": {
         "agentic": null,
         "coding": null,
-        "reasoning": 23,
+        "reasoning": 24,
         "multimodalGrounded": null,
         "knowledge": null,
         "multilingual": null,
@@ -2192,7 +2192,7 @@
         "agentic": 66.3,
         "coding": 62.9,
         "reasoning": 60.7,
-        "multimodalGrounded": 63.4,
+        "multimodalGrounded": 63.6,
         "knowledge": 60.3,
         "multilingual": null,
         "instructionFollowing": 60,
@@ -2208,8 +2208,8 @@
       "categoryRanks": {
         "agentic": 38,
         "coding": 49,
-        "reasoning": 52,
-        "multimodalGrounded": 52,
+        "reasoning": 53,
+        "multimodalGrounded": 51,
         "knowledge": 44,
         "multilingual": null,
         "instructionFollowing": 36,
@@ -2238,7 +2238,7 @@
         "agentic": 68.4,
         "coding": 66.7,
         "reasoning": 62.6,
-        "multimodalGrounded": 64.8,
+        "multimodalGrounded": 65.1,
         "knowledge": 50.3,
         "multilingual": 56,
         "instructionFollowing": 58.1,
@@ -2254,7 +2254,7 @@
       "categoryRanks": {
         "agentic": 31,
         "coding": 40,
-        "reasoning": 43,
+        "reasoning": 44,
         "multimodalGrounded": 36,
         "knowledge": 84,
         "multilingual": 34,
@@ -2300,7 +2300,7 @@
       "categoryRanks": {
         "agentic": 55,
         "coding": 44,
-        "reasoning": 49,
+        "reasoning": 50,
         "multimodalGrounded": 62,
         "knowledge": 50,
         "multilingual": null,
